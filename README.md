@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hello there, I'm NanoCuscusOfGlamour
 
-<!--
-**NanoCuscusOfGlamour/NanoCuscusOfGlamour** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Powered by coffee and curiosity. Creative coder.
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Speaks German & Portuguese
+- Never far from CTFs
+- Happiest with a coffee and a blank page
+- 📍 Based in Madison United States
+- 🌱 Learning French and Portuguese
+- 🔭 Currently building a small CLI tool
+- 📚 Learning C and Ruby
+- 🧪 Exploring automation
+- 🔨 Building a home lab setup
